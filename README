@@ -1,9 +1,36 @@
-US English model for mobile Vosk applications
-
-Copyright 2020 Alpha Cephei Inc
-
 Accuracy: 10.38 (tedlium test) 9.85 (librispeech test-clean)
 Speed: 0.11xRT (desktop)
 Latency: 0.15s (right context)
 
 
+# AI Voice Assistant for Visually Impaired
+
+A Python-based voice assistant with OCR, speech recognition, and an accessible UI.
+
+## Features
+- Voice-controlled interaction (offline)
+- OCR text reading using Tesseract
+- Real-time speech feedback
+- UI built with Kivy
+
+## Setup
+
+### 1. Clone repo
+git clone <your-repo-link>
+cd voice_assistant
+
+### 2. Install dependencies
+pip install -r requirements.txt
+
+### 3. Download Vosk model
+Download from: https://alphacephei.com/vosk/models  
+Extract into `model/` folder
+
+### 4. Install Tesseract OCR
+Install from: https://github.com/tesseract-ocr/tesseract
+
+Update path in code:
+
+
+### 5. Run
+python app.py
