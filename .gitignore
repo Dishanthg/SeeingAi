@@ -1,0 +1,33 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+.venv/
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Environment files
+.env
+
+# Tesseract path configs (optional)
+*.exe
+
+# Large ML models (IMPORTANT)
+model/
+
+# Kivy build files
+*.spec
+build/
+dist/
